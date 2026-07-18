@@ -1,0 +1,17 @@
+{
+  "name": "aegisdx-federation-gateway",
+  "version": "0.1.0",
+  "description": "AegisDX Apollo Federation Gateway",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@apollo/gateway": "^2.5.0",
+    "@apollo/server": "^4.9.0",
+    "express": "^4.18.2",
+    "graphql": "^16.8.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  }
+}
