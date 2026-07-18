@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: mcp-framework
+Version: 0.1.0
+Summary: Core Model Context Protocol (MCP) framework and base connector for AegisDX
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi>=0.100.0
+Requires-Dist: uvicorn>=0.22.0
+Requires-Dist: pydantic>=2.0.0
+Requires-Dist: tenacity>=8.2.0
+Requires-Dist: aiokafka>=0.8.1
+Requires-Dist: strawberry-graphql[fastapi]>=0.190.0
+Requires-Dist: httpx>=0.24.0
+Requires-Dist: opentelemetry-api>=1.20.0
+Requires-Dist: opentelemetry-sdk>=1.20.0
+Requires-Dist: opentelemetry-instrumentation-fastapi>=0.41b0
+Requires-Dist: opentelemetry-exporter-otlp>=1.20.0
+Requires-Dist: neo4j>=5.10.0
+Requires-Dist: qdrant-client>=1.6.0
+
+# AegisDX MCP Framework
+Shared library for model context protocol connectors, retry logic, rate limiting, and Kafka event streaming.
