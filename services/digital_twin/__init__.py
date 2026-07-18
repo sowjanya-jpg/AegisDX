@@ -1,1 +1,0 @@
-# AegisDX Digital Twin Services

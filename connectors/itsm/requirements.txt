@@ -1,2 +1,0 @@
-# Requirements for ITSM connector
-# mcp_framework is installed locally
